@@ -1,9 +1,11 @@
 from .SavingAccount import SavingAccount
 from .PayRollAccount import PayRollAccount
-from .BussinessAccount import BussinessAccount
+from .BusinessAccount import BusinessAccount
+from .exceptions import InsufficientFundsError
 
 __all__ = [
 	"SavingAccount",
 	"PayRollAccount",
-	"BussinessAccount"
+	"BusinessAccount",
+	"InsufficientFundsError"
 ]

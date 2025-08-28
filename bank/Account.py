@@ -10,11 +10,11 @@ class Account(ABC):
 		return f"Hola {self._user.title()} tu saldo es de : ${self.__balance:.2f} en tu cuenta de {self._type}\n"
 
 	@abstractmethod
-	def withdrawal(amount):
+	def withdrawal(self, amount):
 		pass
 
 	@abstractmethod
-	def deposit(amount):
+	def deposit(self, amount):
 		pass
 
 	def get_balance(self):
